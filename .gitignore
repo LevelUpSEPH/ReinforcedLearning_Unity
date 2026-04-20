@@ -1,0 +1,32 @@
+# --- Unity Klasörleri ---
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[MemoryCaptures]/
+UserSettings/
+
+# --- Visual Studio / Rider ---
+.vs/
+.idea/
+*.csproj
+*.sln
+*.unityproj
+*.suo
+
+# --- ML-Agents & Python ---
+venv/
+.venv/
+__pycache__/
+*.pyc
+results/
+# Not: Eğitilmiş .onnx modellerini saklamak isteyebilirsin, 
+# o yüzden results klasörünü komple yoksaymak yerine 
+# sadece checkpointleri (.pt) yoksayabilirsin:
+results/*/checkpoints/
+
+# --- İşletim Sistemi ---
+.DS_Store
+Thumbs.db
